@@ -38,8 +38,8 @@ def edgesToGraph(D, PS, PE, W):
     return G
 
 #Load edges
-file = 'graph.txt'
-file = 'E:/Tomas/Matlab/EMS/MA/graph.txt'
+#file = 'graph.txt'
+file = 'v:/Bayer/geoinf_2026/cv8/graph.txt'
 
 PS, PE, W = loadEdges(file)
 
